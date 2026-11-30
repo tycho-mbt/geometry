@@ -1,10 +1,12 @@
 # `laplaceliu/tycho_geometry`
 
+> Part of the [Tycho](https://github.com/tycho-mbt/tycho) graphics stack — mounted there as the `geometry/` submodule.
+
 Zero-dependency pure-MoonBit **mesh data, parametric primitive generators, and
 geometry-only format IO**, built on `laplaceliu/tycho_math` and nothing else.
 
-This module is the CPU content layer of the Tycho graphics stack (see
-[ADR-003](../../roadmap/adr-003-standalone-geometry-module.md)):
+This module is the CPU content layer of the Tycho graphics stack (ADR-003, kept
+with the [meta-repo](https://github.com/tycho-mbt/tycho) design notes):
 
 - **No GPU / RHI dependency** — compiles on `native`, `wasm`, and `js`, and all
   tests run headless.
